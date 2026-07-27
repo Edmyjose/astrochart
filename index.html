@@ -45,12 +45,12 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     
-    <!-- Favicon Links (placeholders - update with actual favicons) -->
-    <!-- CREAR CARPETA /images/ y subir favicons ahí -->
+    <!-- Favicon Links -->
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png">
+    <link rel="apple-touch-icon" href="images/favicon-96x96.png">
     
     <!-- Preload critical images -->
     <link rel="preload" href="images/screenshots/screenshot1.png" as="image" type="image/png">
@@ -200,8 +200,11 @@
             gap: 10px;
         }
         
-        .logo i {
-            font-size: 32px;
+        .app-logo-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            object-fit: contain;
         }
         
         .nav-links {
