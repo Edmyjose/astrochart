@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary Meta Tags -->
-    <title>AstroChart: Guía Astrológica | App Android</title>
-    <meta name="description" content="AstroChart: Guía Astrológica: La primera app que combina Swiss Ephemeris (datos astronómicos profesionales) con Google Gemini AI para interpretaciones astrológicas precisas y personalizadas. Descarga gratis en Google Play.">
-    <meta name="keywords" content="astrología, birth chart, carta natal, zodiaco, horóscopo, IA, inteligencia artificial, Swiss Ephemeris, astronomía, app android, kotlin, jetpack compose, gemini ai, google play, ejs studios">
+    <title>✨ AstroChart: Guía Astrológica & Carta Natal con IA | App Android</title>
+    <meta name="description" content="AstroChart: La app astronómica y astrológica que combina Swiss Ephemeris con Google Gemini AI para cartas natales precisas e interpretaciones personalizadas. Descarga en Google Play.">
+    <meta name="keywords" content="astrología, birth chart, carta natal, zodiaco, horóscopo, IA, inteligencia artificial, Swiss Ephemeris, astronomía, app android, kotlin, gemini ai, google play, ejs studios">
     <meta name="author" content="EJS Studios">
     <meta name="robots" content="index, follow">
     <meta name="language" content="Spanish, English">
@@ -15,48 +15,45 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://astrochart.ejsstudios.com/">
-    <meta property="og:title" content="AstroChart: Guía Astrológica">
-    <meta property="og:description" content="La primera app que combina datos astronómicos profesionales (Swiss Ephemeris) con IA (Google Gemini) para interpretaciones astrológicas precisas.">
+    <meta property="og:title" content="✨ AstroChart: Guía Astrológica & Carta Natal con IA">
+    <meta property="og:description" content="Precisión astronómica profesional (Swiss Ephemeris) combinada con Inteligencia Artificial (Google Gemini) en tu bolsillo.">
     <meta property="og:image" content="https://astrochart.ejsstudios.com/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:locale" content="es_ES, en_US">
-    <meta property="og:site_name" content="Birth Chart Generator">
+    <meta property="og:site_name" content="AstroChart">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://astrochart.ejsstudios.com/">
-    <meta property="twitter:title" content="AstroChart: Guía Astrológica">
-    <meta property="twitter:description" content="App de astrología con cálculos científicos (Swiss Ephemeris) e interpretaciones de IA (Google Gemini).">
+    <meta property="twitter:title" content="✨ AstroChart: Guía Astrológica & Carta Natal con IA">
+    <meta property="twitter:description" content="Cálculos astronómicos científicos e interpretaciones personalizadas con Google Gemini AI.">
     <meta property="twitter:image" content="https://astrochart.ejsstudios.com/images/twitter-card.jpg">
     
-    <!-- Additional Tags -->
-    <meta name="theme-color" content="#6a11cb">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Birth Chart Generator">
-    <meta name="application-name" content="Birth Chart Generator">
-    <meta name="mobile-web-app-capable" content="yes">
-    
-    <!-- Canonical URL -->
+    <meta name="theme-color" content="#1a0e30">
     <link rel="canonical" href="https://astrochart.ejsstudios.com/">
     
-    <!-- Preconnect for Performance -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <!-- Preconnect & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <!-- Favicon Links -->
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png">
     <link rel="apple-touch-icon" href="images/favicon-96x96.png">
     
-    <!-- Preload critical images -->
-    <link rel="preload" href="images/screenshots/screenshot1.png" as="image" type="image/png">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Preload critical screenshot -->
+    <link rel="preload" href="images/screenshot1.png" as="image" type="image/png">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YZDT7QXWXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-YZDT7QXWXX');
+    </script>
     
     <!-- Structured Data (Schema.org) -->
     <script type="application/ld+json">
@@ -64,7 +61,7 @@
       "@context": "https://schema.org",
       "@type": "MobileApplication",
       "name": "AstroChart: Guía Astrológica",
-      "description": "Astrology app combining Swiss Ephemeris astronomical data with Google Gemini AI for personalized interpretations.",
+      "description": "App de astrología que combina datos astronómicos Swiss Ephemeris con Google Gemini AI para interpretaciones de cartas natales.",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android",
       "url": "https://play.google.com/store/apps/details?id=com.ejs.birthchart",
@@ -73,1096 +70,957 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.5",
-        "ratingCount": "15"
-      },
       "author": {
         "@type": "Organization",
         "name": "EJS Studios",
         "url": "https://ejsstudios.com/"
-      },
-      "screenshot": [
-        {
-          "@type": "ImageObject",
-          "url": "https://astrochart.ejsstudios.com/images/screenshot1.png",
-          "caption": "Interactive Birth Chart Screen"
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://astrochart.ejsstudios.com/images/screenshot2.png",
-          "caption": "AI Interpretation Interface"
-        }
-      ]
+      }
     }
     </script>
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "EJS Studios",
-      "url": "https://ejsstudios.com",
-      "logo": "https://ejsstudios.com/logo.png",
-      "sameAs": [
-        "https://play.google.com/store/apps/details?id=com.ejs.birthchart",
-        "https://astrochart.ejsstudios.com/"
-      ]
-    }
-    </script>
+
+    <!-- Cosmic UI Glassmorphism Styles -->
     <style>
         :root {
-            --primary: #6a11cb;
-            --secondary: #2575fc;
-            --dark: #1a1a2e;
-            --light: #f8f9fa;
-            --accent: #ff6b6b;
-            --success: #00b894;
+            --bg-dark: #0b0818;
+            --bg-card: rgba(26, 16, 48, 0.75);
+            --bg-card-hover: rgba(45, 27, 82, 0.85);
+            --nav-bg: rgba(11, 8, 24, 0.85);
+            
+            --purple-main: #a855f7;
+            --purple-glow: #c084fc;
+            --gold-accent: #f59e0b;
+            --cyan-accent: #06b6d4;
+            --pink-accent: #ec4899;
+            
+            --text-light: #f8fafc;
+            --text-muted: #cbd5e1;
+            --text-dim: #94a3b8;
+            
+            --border-glass: rgba(255, 255, 255, 0.12);
+            --border-purple: rgba(168, 85, 247, 0.35);
+            --border-gold: rgba(245, 158, 11, 0.35);
+            
+            --font-title: 'Outfit', sans-serif;
+            --font-body: 'Inter', sans-serif;
         }
-        
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
-        
+
         body {
-            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
-            color: var(--light);
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(circle at 15% 20%, rgba(168, 85, 247, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 85% 60%, rgba(6, 182, 212, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 50% 90%, rgba(236, 72, 153, 0.12) 0%, transparent 55%);
+            background-attachment: fixed;
+            color: var(--text-light);
             line-height: 1.6;
             overflow-x: hidden;
+            scroll-behavior: smooth;
         }
-        
+
         .container {
-            max-width: 1200px;
+            max-width: 1240px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 1.5rem;
         }
-        
-        /* Language Toggle */
-        .lang-toggle {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border-radius: 50px;
-            padding: 8px;
-            display: flex;
-            gap: 5px;
+
+        /* Language Toggle Classes */
+        .lang-content { display: none !important; }
+        .lang-content.active { display: inline-block !important; }
+        div.lang-content.active, p.lang-content.active, section.lang-content.active { display: block !important; }
+        h1.lang-content.active, h2.lang-content.active, h3.lang-content.active, h4.lang-content.active { display: block !important; }
+
+        /* Typography & Gradient Text */
+        h1, h2, h3, h4 {
+            font-family: var(--font-title);
+            font-weight: 700;
+            letter-spacing: -0.02em;
         }
-        
-        .lang-btn {
-            background: transparent;
-            border: none;
-            color: white;
-            padding: 8px 16px;
-            border-radius: 25px;
-            cursor: pointer;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-        
-        .lang-btn.active {
-            background: var(--primary);
-            color: white;
-        }
-        
-        /* Navigation */
-        nav {
-            padding: 25px 0;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 999;
-            background: rgba(26, 26, 46, 0.95);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        .nav-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .logo {
-            font-size: 28px;
-            font-weight: 800;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
+
+        .cosmic-gradient-text {
+            background: linear-gradient(135deg, #c084fc 0%, #38bdf8 50%, #f472b6 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
-        
-        .app-logo-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 8px;
-            object-fit: contain;
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
-        
-        .nav-links {
-            display: flex;
-            gap: 30px;
-        }
-        
-        .nav-links a {
-            color: var(--light);
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.3s ease;
-            font-size: 16px;
-        }
-        
-        .nav-links a:hover {
-            color: var(--accent);
-        }
-        
-        .download-btn {
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            color: white;
-            border: none;
-            padding: 12px 30px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 16px;
-            cursor: pointer;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        
-        .download-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(106, 17, 203, 0.3);
-        }
-        
-        /* Hero Section */
-        .hero {
-            padding: 180px 0 100px;
+
+        .section-title {
+            font-size: 2.75rem;
             text-align: center;
-            position: relative;
-            overflow: hidden;
+            margin-bottom: 0.75rem;
         }
-        
-        .hero-bg {
-            position: absolute;
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 1.15rem;
+            max-width: 680px;
+            margin: 0 auto 3.5rem auto;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.65rem;
+            padding: 0.9rem 1.85rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid transparent;
+        }
+
+        .btn-playstore {
+            background: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 25px rgba(168, 85, 247, 0.45);
+        }
+
+        .btn-playstore:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(168, 85, 247, 0.7);
+            background: linear-gradient(135deg, #9333ea 0%, #6d28d9 100%);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 20px rgba(16, 185, 129, 0.35);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(16, 185, 129, 0.55);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-light);
+            border-color: var(--border-glass);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.14);
+            border-color: var(--purple-glow);
+            transform: translateY(-3px);
+        }
+
+        /* Glassmorphic Navbar */
+        .navbar {
+            position: fixed;
             top: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
-            background: url('images/hero-bg.jpg') center/cover no-repeat,
-                        radial-gradient(circle at 20% 50%, rgba(106, 17, 203, 0.2) 0%, transparent 50%),
-                        radial-gradient(circle at 80% 20%, rgba(37, 117, 252, 0.15) 0%, transparent 50%);
-            z-index: -1;
-            opacity: 0.8;
+            right: 0;
+            z-index: 1000;
+            background: var(--nav-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-glass);
+            padding: 0.85rem 0;
         }
-        
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.35rem;
+            font-weight: 800;
+            font-family: var(--font-title);
+        }
+
+        .brand-logo i {
+            font-size: 1.6rem;
+            color: var(--gold-accent);
+            filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.6));
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.25s ease;
+        }
+
+        .nav-menu a:hover {
+            color: var(--purple-glow);
+        }
+
+        /* Language Switcher */
+        .lang-switcher {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--border-glass);
+            border-radius: 30px;
+            padding: 3px;
+        }
+
+        .lang-btn {
+            background: none;
+            border: none;
+            color: var(--text-dim);
+            padding: 0.35rem 0.85rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .lang-btn.active {
+            background: var(--purple-main);
+            color: #ffffff;
+            box-shadow: 0 0 12px rgba(168, 85, 247, 0.5);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 11rem 0 6rem 0;
+            position: relative;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.45rem 1.25rem;
+            border-radius: 30px;
+            background: rgba(168, 85, 247, 0.12);
+            border: 1px solid var(--border-purple);
+            color: var(--purple-glow);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.75rem;
+            backdrop-filter: blur(8px);
+        }
+
         .hero h1 {
-            font-size: 3.5rem;
-            margin-bottom: 20px;
-            background: linear-gradient(45deg, #fff, #a8edea);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            line-height: 1.2;
-        }
-        
-        .hero-subtitle {
-            font-size: 1.5rem;
-            color: #b0b0d0;
-            margin-bottom: 30px;
-            max-width: 800px;
+            font-size: 3.8rem;
+            line-height: 1.15;
+            margin-bottom: 1.25rem;
+            max-width: 900px;
             margin-left: auto;
             margin-right: auto;
         }
-        
-        .highlight {
-            color: var(--accent);
-            font-weight: 700;
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 780px;
+            margin: 0 auto 2.5rem auto;
         }
-        
-        .cta-buttons {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            margin-top: 40px;
-        }
-        
-        .play-store-btn {
-            background: #000;
-            color: white;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 18px;
-            cursor: pointer;
+
+        .hero-cta {
             display: flex;
             align-items: center;
-            gap: 10px;
-            transition: transform 0.3s ease;
+            justify-content: center;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
         }
-        
-        .play-store-btn:hover {
-            transform: translateY(-3px);
+
+        /* Screenshots Showcase Grid */
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 1rem;
         }
-        
-        .play-store-btn i {
-            font-size: 24px;
+
+        .screenshot-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: 20px;
+            overflow: hidden;
+            backdrop-filter: blur(12px);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
         }
-        
+
+        .screenshot-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .screenshot-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--purple-glow);
+            box-shadow: 0 20px 45px rgba(168, 85, 247, 0.3);
+        }
+
+        .screenshot-card:hover img {
+            transform: scale(1.04);
+        }
+
         /* Features Section */
-        .features {
-            padding: 100px 0;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 40px;
-            margin: 40px 0;
+        .features-section {
+            padding: 6rem 0;
         }
-        
-        .section-title {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 60px;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        
+
         .features-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 40px;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
         }
-        
+
         .feature-card {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
             border-radius: 20px;
-            padding: 40px 30px;
-            text-align: center;
-            transition: transform 0.3s ease;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 2.25rem;
+            backdrop-filter: blur(14px);
+            transition: all 0.35s ease;
+            position: relative;
         }
-        
+
         .feature-card:hover {
-            transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.15);
+            background: var(--bg-card-hover);
+            border-color: var(--border-purple);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(168, 85, 247, 0.15);
         }
-        
+
         .feature-icon {
-            font-size: 50px;
-            margin-bottom: 25px;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        
-        .feature-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-            color: white;
-        }
-        
-        .feature-card p {
-            color: #b0b0d0;
-            font-size: 1.1rem;
-        }
-        
-        /* Screenshots */
-        .screenshots {
-            padding: 100px 0;
-        }
-        
-        .screenshot-container {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            flex-wrap: wrap;
-            margin-top: 50px;
-        }
-        
-        .screenshot {
-            width: 250px;
-            border-radius: 25px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-            transition: transform 0.3s ease;
-            border: 3px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        .screenshot:hover {
-            transform: translateY(-10px);
-        }
-        
-        /* How It Works */
-        .how-it-works {
-            padding: 100px 0;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 40px;
-            margin: 40px 0;
-        }
-        
-        .steps {
-            display: flex;
-            justify-content: center;
-            gap: 50px;
-            flex-wrap: wrap;
-            margin-top: 50px;
-        }
-        
-        .step {
-            text-align: center;
-            max-width: 250px;
-        }
-        
-        .step-number {
             width: 60px;
             height: 60px;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            border-radius: 50%;
+            border-radius: 16px;
+            background: rgba(168, 85, 247, 0.15);
+            border: 1px solid var(--border-purple);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 24px;
-            font-weight: 700;
-            margin: 0 auto 20px;
+            font-size: 1.75rem;
+            color: var(--purple-glow);
+            margin-bottom: 1.25rem;
         }
-        
-        .step h4 {
-            font-size: 1.3rem;
-            margin-bottom: 15px;
-            color: white;
-        }
-        
 
-        
-        /* Footer */
-        footer {
-            background: rgba(0, 0, 0, 0.3);
-            padding: 60px 0 30px;
-            margin-top: 100px;
+        .feature-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.75rem;
+            color: #ffffff;
         }
-        
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            margin-bottom: 40px;
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
         }
-        
-        .footer-column h4 {
-            font-size: 1.3rem;
-            margin-bottom: 20px;
-            color: white;
+
+        /* Interactive Astrology Calculator Widget */
+        .calculator-section {
+            padding: 6rem 0;
         }
-        
-        .footer-links {
-            list-style: none;
-        }
-        
-        .footer-links li {
-            margin-bottom: 10px;
-        }
-        
-        .footer-links a {
-            color: #b0b0d0;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-        
-        .footer-links a:hover {
-            color: var(--accent);
-        }
-        
-        .copyright {
+
+        .calculator-box {
+            background: linear-gradient(135deg, rgba(26, 16, 48, 0.9) 0%, rgba(15, 10, 30, 0.95) 100%);
+            border: 1px solid var(--border-gold);
+            border-radius: 24px;
+            padding: 3.5rem 2.5rem;
+            backdrop-filter: blur(16px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(245, 158, 11, 0.12);
+            max-width: 850px;
+            margin: 0 auto;
             text-align: center;
-            padding-top: 30px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            color: #b0b0d0;
-            font-size: 0.9rem;
         }
-        
-        /* Language Content */
-        .lang-content {
+
+        .calc-form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+
+        .calc-input {
+            padding: 0.9rem 1.25rem;
+            border-radius: 12px;
+            background: rgba(8, 6, 20, 0.7);
+            border: 1px solid var(--border-glass);
+            color: #ffffff;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.25s ease;
+        }
+
+        .calc-input:focus {
+            border-color: var(--gold-accent);
+            box-shadow: 0 0 15px rgba(245, 158, 11, 0.3);
+        }
+
+        .calc-result {
+            margin-top: 2rem;
+            padding: 1.75rem;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             display: none;
         }
-        
-        .lang-content.active {
-            display: block;
+
+        .calc-sign-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--gold-accent);
+            margin-bottom: 0.5rem;
         }
-        
-        /* Mobile Responsive */
+
+        /* FAQ Accordion */
+        .faq-section {
+            padding: 6rem 0;
+        }
+
+        .faq-container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: 14px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: border-color 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--border-purple);
+        }
+
+        .faq-item summary {
+            padding: 1.25rem 1.75rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffffff;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .faq-item summary::-webkit-details-marker { display: none; }
+
+        .faq-item summary::after {
+            content: '\f078';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--purple-glow);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item[open] summary::after {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 1rem 1.75rem 1.5rem 1.75rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Footer */
+        .footer {
+            background: #05030a;
+            border-top: 1px solid var(--border-glass);
+            padding: 4rem 0 2rem 0;
+            color: var(--text-muted);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: color 0.25s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--purple-glow);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.88rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 992px) {
+            .hero h1 { font-size: 2.8rem; }
+        }
+
         @media (max-width: 768px) {
-            .nav-links {
-                display: none;
-            }
-            
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-            
-            .hero-subtitle {
-                font-size: 1.2rem;
-            }
-            
-            .cta-buttons {
-                flex-direction: column;
-                align-items: center;
-            }
-            
-            .play-store-btn, .download-btn {
-                width: 100%;
-                max-width: 300px;
-                justify-content: center;
-            }
-            
-            .screenshot {
-                width: 200px;
-            }
-        }
-        
-        /* Print Styles */
-        @media print {
-            .lang-toggle, .download-btn, .play-store-btn {
-                display: none !important;
-            }
-            
-            body {
-                background: white !important;
-                color: black !important;
-            }
-            
-            .feature-card, .testimonial-card {
-                border: 1px solid #ddd !important;
-                background: white !important;
-                color: black !important;
-            }
-        }
-        
-        /* Accessibility Improvements */
-        .download-btn:focus, .play-store-btn:focus, .lang-btn:focus {
-            outline: 3px solid var(--accent);
-            outline-offset: 3px;
-        }
-        
-        /* Reduced Motion */
-        @media (prefers-reduced-motion: reduce) {
-            * {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
-            
-            .floating {
-                animation: none !important;
-            }
-        }
-        
-        /* High Contrast Mode */
-        @media (prefers-contrast: high) {
-            :root {
-                --primary: #0000FF;
-                --secondary: #FF0000;
-                --accent: #FFFF00;
-            }
-        }
-        
-        /* Image loading optimization */
-        .screenshot {
-            loading: lazy;
-        }
-        
-        /* Animations */
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-20px); }
-        }
-        
-        .floating {
-            animation: float 5s ease-in-out infinite;
+            .nav-menu { display: none; }
+            .hero { padding: 9rem 0 4rem 0; }
+            .hero h1 { font-size: 2.15rem; }
+            .section-title { font-size: 2rem; }
         }
     </style>
 </head>
-<body>
-    <!-- Language Toggle -->
-    <div class="lang-toggle">
-        <button class="lang-btn active" data-lang="es">ES</button>
-        <button class="lang-btn" data-lang="en">EN</button>
-    </div>
 
-    <!-- Navigation -->
-    <nav>
-        <div class="container nav-content">
-            <div class="logo">
-                <img src="images/icons/app-icon.png" alt="AstroChart App Icon" class="app-logo-icon">
-                <span class="lang-content es active">AstroChart: Guía Astrológica</span>
-                <span class="lang-content en">AstroChart: Zodiac Guide</span>
-            </div>
-            <div class="nav-links">
-                <a href="#features" class="lang-content es active">Características</a>
-                <a href="#features" class="lang-content en">Features</a>
-                <a href="#how-it-works" class="lang-content es active">Cómo Funciona</a>
-                <a href="#how-it-works" class="lang-content en">How It Works</a>
-                <a href="#screenshots" class="lang-content es active">Capturas</a>
-                <a href="#screenshots" class="lang-content en">Screenshots</a>
-                <a href="#faq" class="lang-content es active">FAQ</a>
-                <a href="#faq" class="lang-content en">FAQ</a>
-            </div>
-            <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" target="_blank" class="download-btn" style="text-decoration: none;">
-                <i class="fab fa-google-play"></i>
-                <span class="lang-content es active">Descargar</span>
-                <span class="lang-content en">Download</span>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo" aria-label="AstroChart Home">
+                <i class="fas fa-sparkles"></i> AstroChart
             </a>
+            <ul class="nav-menu">
+                <li>
+                    <a href="#features">
+                        <span class="lang-content es active">Características</span>
+                        <span class="lang-content en">Features</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#calculator">
+                        <span class="lang-content es active">Calculadora</span>
+                        <span class="lang-content en">Calculator</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#screenshots">
+                        <span class="lang-content es active">Capturas</span>
+                        <span class="lang-content en">Screenshots</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#faq">
+                        <span class="lang-content es active">Preguntas Frecuentes</span>
+                        <span class="lang-content en">FAQ</span>
+                    </a>
+                </li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <!-- Language Selector -->
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="es">ES</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" target="_blank" rel="noopener noreferrer" class="btn btn-playstore" style="padding: 0.5rem 1.25rem; font-size: 0.88rem;">
+                    <i class="fab fa-google-play"></i> App
+                </a>
+            </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-bg"></div>
         <div class="container">
-            <h1 class="lang-content es active">Astrología <span class="highlight">Científica</span> con <span class="highlight">IA</span></h1>
-            <h1 class="lang-content en">Scientific <span class="highlight">Astrology</span> with <span class="highlight">AI</span></h1>
+            <div class="hero-badge">
+                <i class="fas fa-microchip"></i> Swiss Ephemeris + Google Gemini AI
+            </div>
+            
+            <h1 class="lang-content es active">Astrología Científica & <span class="cosmic-gradient-text">Carta Natal con IA</span></h1>
+            <h1 class="lang-content en">Scientific Astrology & <span class="cosmic-gradient-text">Birth Chart powered by AI</span></h1>
             
             <p class="hero-subtitle lang-content es active">
-                La primera app que combina <strong>Swiss Ephemeris</strong> (datos astronómicos profesionales) 
-                con <strong>Google Gemini AI</strong> para interpretaciones precisas y personalizadas.
+                La primera app Android que combina la precisión astronómica milimétrica de Swiss Ephemeris con la potencia de Google Gemini AI para interpretar tu mapa astral.
             </p>
             <p class="hero-subtitle lang-content en">
-                The first app that combines <strong>Swiss Ephemeris</strong> (professional astronomical data) 
-                with <strong>Google Gemini AI</strong> for accurate and personalized interpretations.
+                The first Android app combining millimeter astronomical accuracy from Swiss Ephemeris with the analytical power of Google Gemini AI to interpret your astrological map.
             </p>
-            
-            <div class="cta-buttons">
-                <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" target="_blank" class="play-store-btn" style="text-decoration: none;">
-                    <i class="fab fa-google-play"></i>
-                    <div>
-                        <div class="lang-content es active">Disponible en</div>
-                        <div class="lang-content en">Get it on</div>
-                        <div style="font-size: 24px;">Google Play</div>
-                    </div>
+
+            <div class="hero-cta">
+                <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" target="_blank" rel="noopener noreferrer" class="btn btn-playstore">
+                    <i class="fab fa-google-play"></i> 
+                    <span class="lang-content es active">Descargar en Google Play</span>
+                    <span class="lang-content en">Download on Google Play</span>
                 </a>
-                <button class="download-btn" id="apk-download-btn">
-                    <i class="fas fa-download"></i>
-                    <span class="lang-content es active">Descargar APK</span>
-                    <span class="lang-content en">Download APK</span>
-                </button>
+                <a href="#calculator" class="btn btn-secondary">
+                    <i class="fas fa-magic"></i> 
+                    <span class="lang-content es active">Probar Calculadora Gratuita</span>
+                    <span class="lang-content en">Try Free Calculator</span>
+                </a>
+                <a href="https://wa.me/584242920043" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> 
+                    <span class="lang-content es active">Soporte WhatsApp</span>
+                    <span class="lang-content en">WhatsApp Support</span>
+                </a>
+            </div>
+
+            <!-- App Screenshots Showcase Grid -->
+            <div class="showcase-grid" id="screenshots">
+                <div class="screenshot-card">
+                    <img src="images/screenshot1.png" alt="Carta Natal Interactiva AstroChart">
+                </div>
+                <div class="screenshot-card">
+                    <img src="images/screenshot2.png" alt="Análisis con Inteligencia Artificial Gemini">
+                </div>
+                <div class="screenshot-card">
+                    <img src="images/screenshot3.png" alt="Horóscopos y Transitos Diarios">
+                </div>
+                <div class="screenshot-card">
+                    <img src="images/screenshot4.png" alt="Sinastría y Energías Cósmicas">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Astrology Calculator Section -->
+    <section id="calculator" class="calculator-section">
+        <div class="container">
+            <div class="calculator-box">
+                <h2 class="section-title lang-content es active">Calculadora de <span class="gold-gradient-text">Signo Solar & Elemento</span></h2>
+                <h2 class="section-title lang-content en">Sun Sign & <span class="gold-gradient-text">Element Calculator</span></h2>
+                
+                <p style="color: var(--text-muted);" class="lang-content es active">Ingresa tu fecha de nacimiento para recibir una lectura rápida generada por el algoritmo de AstroChart.</p>
+                <p style="color: var(--text-muted);" class="lang-content en">Enter your birth date to get an instant preview reading generated by AstroChart algorithm.</p>
+
+                <div class="calc-form">
+                    <input type="date" id="calcBirthDate" class="calc-input" value="2000-03-21">
+                    <button type="button" onclick="calculateAstrology()" class="btn btn-playstore">
+                        <i class="fas fa-star"></i> 
+                        <span class="lang-content es active">Calcular Carta Preview</span>
+                        <span class="lang-content en">Calculate Preview Chart</span>
+                    </button>
+                </div>
+
+                <div id="calcResult" class="calc-result">
+                    <div class="calc-sign-title" id="resSignName">Aries (Fuego / Fire)</div>
+                    <p id="resSignDesc" style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 1.5rem;"></p>
+                    <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" target="_blank" rel="noopener noreferrer" class="btn btn-playstore">
+                        <i class="fab fa-google-play"></i> 
+                        <span class="lang-content es active">Descargar App Completa con IA Gemini</span>
+                        <span class="lang-content en">Download Full App with Gemini AI</span>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Features Section -->
-    <section class="features" id="features">
+    <section id="features" class="features-section">
         <div class="container">
-            <h2 class="section-title lang-content es active">Características Principales</h2>
-            <h2 class="section-title lang-content en">Key Features</h2>
-            
+            <h2 class="section-title lang-content es active">Características <span class="cosmic-gradient-text">Destacadas</span></h2>
+            <h2 class="section-title lang-content en">Key <span class="cosmic-gradient-text">Features</span></h2>
+            <p class="section-subtitle lang-content es active">Todo lo que necesitas para explorar tu universo astrológico con máxima precisión.</p>
+            <p class="section-subtitle lang-content en">Everything you need to explore your astrological universe with maximum accuracy.</p>
+
             <div class="features-grid">
-                <div class="feature-card floating" style="animation-delay: 0s;">
-                    <div class="feature-icon">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3 class="lang-content es active">Cálculos Profesionales</h3>
-                    <h3 class="lang-content en">Professional Calculations</h3>
-                    <p class="lang-content es active">
-                        Usamos Swiss Ephemeris, la misma data que astrólogos profesionales. 
-                        Precisión milimétrica en posiciones planetarias.
-                    </p>
-                    <p class="lang-content en">
-                        We use Swiss Ephemeris, the same data as professional astrologers. 
-                        Millimeter precision in planetary positions.
-                    </p>
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-atom"></i></div>
+                    <h3 class="lang-content es active">Swiss Ephemeris Profesional</h3>
+                    <h3 class="lang-content en">Swiss Ephemeris Engine</h3>
+                    <p class="lang-content es active">Cálculos astronómicos científicos de alta precisión offline con efemérides profesionales utilizadas por astrólogos de todo el mundo.</p>
+                    <p class="lang-content en">High precision scientific offline astronomical calculations using professional ephemeris used worldwide.</p>
                 </div>
-                
-                <div class="feature-card floating" style="animation-delay: 1s;">
-                    <div class="feature-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <h3 class="lang-content es active">IA Avanzada</h3>
-                    <h3 class="lang-content en">Advanced AI</h3>
-                    <p class="lang-content es active">
-                        Google Gemini AI analiza tu carta natal y genera interpretaciones 
-                        personalizadas, no respuestas predefinidas.
-                    </p>
-                    <p class="lang-content en">
-                        Google Gemini AI analyzes your birth chart and generates personalized 
-                        interpretations, not predefined answers.
-                    </p>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-brain"></i></div>
+                    <h3 class="lang-content es active">Google Gemini AI Integrado</h3>
+                    <h3 class="lang-content en">Google Gemini AI Inside</h3>
+                    <p class="lang-content es active">Interpretaciones personalizadas y profundas de tu carta natal, tránsitos planetarios, aspectos y compatibilidades generadas por Inteligencia Artificial.</p>
+                    <p class="lang-content en">Personalized deep interpretations of your birth chart, transits, and synastry powered by Artificial Intelligence.</p>
                 </div>
-                
-                <div class="feature-card floating" style="animation-delay: 2s;">
-                    <div class="feature-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3 class="lang-content es active">Gráficos Interactivos</h3>
-                    <h3 class="lang-content en">Interactive Charts</h3>
-                    <p class="lang-content es active">
-                        Visualiza tu carta natal con gráficos SVG interactivos. 
-                        Zoom, rotación y exportación a imagen.
-                    </p>
-                    <p class="lang-content en">
-                        Visualize your birth chart with interactive SVG charts. 
-                        Zoom, rotation, and export to image.
-                    </p>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-moon"></i></div>
+                    <h3 class="lang-content es active">Horóscopo & Transitos Diarios</h3>
+                    <h3 class="lang-content en">Daily Horoscopes & Transits</h3>
+                    <p class="lang-content es active">Monitorea el clima astrológico diario adaptado exactamente a tus coordenadas de nacimiento guardadas de forma segura.</p>
+                    <p class="lang-content en">Track daily astrological weather customized exactly to your securely saved birth coordinates.</p>
                 </div>
-                
-                <div class="feature-card floating" style="animation-delay: 3s;">
-                    <div class="feature-icon">
-                        <i class="fas fa-moon"></i>
-                    </div>
-                    <h3 class="lang-content es active">Módulos Completos</h3>
-                    <h3 class="lang-content en">Complete Modules</h3>
-                    <p class="lang-content es active">
-                        Numerología, Tarot, Fases Lunares, Eclipses y más. 
-                        Todo en una sola app.
-                    </p>
-                    <p class="lang-content en">
-                        Numerology, Tarot, Moon Phases, Eclipses and more. 
-                        Everything in one app.
-                    </p>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-heart-pulse"></i></div>
+                    <h3 class="lang-content es active">Sinastría & Compatibilidad</h3>
+                    <h3 class="lang-content en">Synastry & Compatibility</h3>
+                    <p class="lang-content es active">Compara dos cartas natales para analizar la compatibilidad amorosa, emocional y energética entre dos personas en detalle.</p>
+                    <p class="lang-content en">Compare two birth charts to analyze love, emotional, and energetic compatibility between people.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 class="lang-content es active">Privacidad & Firebase Cloud</h3>
+                    <h3 class="lang-content en">Privacy & Firebase Cloud</h3>
+                    <p class="lang-content es active">Tus datos de nacimiento se resguardan de forma encriptada y privada con Firebase Authentication. Solo tú tienes acceso a tu información.</p>
+                    <p class="lang-content en">Your birth data is safely encrypted with Firebase Authentication. Only you have access to your private info.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-mobile-screen"></i></div>
+                    <h3 class="lang-content es active">Jetpack Compose & Kotlin</h3>
+                    <h3 class="lang-content en">Jetpack Compose & Kotlin</h3>
+                    <p class="lang-content es active">Diseño nativo para Android moderno, con modo oscuro elegante, animaciones fluidas y bajo consumo de batería.</p>
+                    <p class="lang-content en">Modern native Android UI design with dark mode, fluid animations, and low battery consumption.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Screenshots Section -->
-    <section class="screenshots" id="screenshots">
+    <!-- FAQ Accordion Section (All 6 Questions Bilingually Supported) -->
+    <section id="faq" class="faq-section">
         <div class="container">
-            <h2 class="section-title lang-content es active">Capturas de Pantalla</h2>
-            <h2 class="section-title lang-content en">App Screenshots</h2>
+            <h2 class="section-title lang-content es active">Preguntas <span class="cosmic-gradient-text">Frecuentes</span></h2>
+            <h2 class="section-title lang-content en">Frequently <span class="cosmic-gradient-text">Asked Questions</span></h2>
             
-            <div class="screenshot-container">
-                <!-- IMAGE 1: Main Birth Chart Screen -->
-                <!-- PROMPT PARA IMAGEN 1: "Modern Android app screen showing an interactive birth chart with zodiac wheel, planets positions, and clean material design UI. Dark theme with purple accents, showing user birth data input. Professional, clean, astrology app interface" -->
-                <!-- TAMAÑO: 1080x1920px (Mobile screenshot) -->
-                <!-- SUBIR A: /images/screenshots/screenshot1.png dentro de la misma carpeta que index.html -->
-                <img src="images/screenshots/screenshot1.png" alt="Birth Chart Screen - App de astrología con cálculos científicos" class="screenshot">
-                
-                <!-- IMAGE 2: AI Interpretation Screen -->
-                <!-- PROMPT PARA IMAGEN 2: "Android app screen showing AI-generated astrology interpretation with Gemini AI logo. Chat interface showing personalized reading about planetary positions. Clean, modern design with gradient background." -->
-                <!-- TAMAÑO: 1080x1920px (Mobile screenshot) -->
-                <!-- SUBIR A: /images/screenshots/screenshot2.png dentro de la misma carpeta que index.html -->
-                <img src="images/screenshots/screenshot2.png" alt="IA Gemini AI interpretando carta natal" class="screenshot">
-                
-                <!-- IMAGE 3: Daily Horoscope -->
-                <!-- PROMPT PARA IMAGEN 3: "Mobile app daily horoscope screen showing zodiac signs with today's predictions. Colorful zodiac icons, personalized recommendations, clean typography. Modern astrology app design." -->
-                <!-- TAMAÑO: 1080x1920px (Mobile screenshot) -->
-                <!-- SUBIR A: /images/screenshots/screenshot3.png dentro de la misma carpeta que index.html -->
-                <img src="images/screenshots/screenshot3.png" alt="Horóscopo diario personalizado con IA" class="screenshot">
-                
-                <!-- IMAGE 4: Numerology Calculator -->
-                <!-- PROMPT PARA IMAGEN 4: "Numerology calculator screen in astrology app showing life path number, expression number, soul urge number with detailed explanations. Clean UI with numbers visualization." -->
-                <!-- TAMAÑO: 1080x1920px (Mobile screenshot) -->
-                <!-- SUBIR A: /images/screenshots/screenshot4.png dentro de la misma carpeta que index.html -->
-                <img src="images/screenshots/screenshot4.png" alt="Calculadora de numerología con interpretación" class="screenshot">
-            </div>
-        </div>
-    </section>
+            <div class="faq-container">
+                <!-- Question 1 -->
+                <details class="faq-item" open>
+                    <summary>
+                        <span class="lang-content es active">¿Cómo se calculan los datos en AstroChart?</span>
+                        <span class="lang-content en">How are data calculated in AstroChart?</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p class="lang-content es active">
+                            Usamos <strong>Swiss Ephemeris</strong>, la misma base de datos astronómicos que utilizan los astrólogos profesionales. Cálculos offline con precisión científica milimétrica.
+                        </p>
+                        <p class="lang-content en">
+                            We use <strong>Swiss Ephemeris</strong>, the same astronomical database used by professional astrologers. Offline calculations with scientific precision.
+                        </p>
+                    </div>
+                </details>
 
-    <!-- How It Works Section -->
-    <section class="how-it-works" id="how-it-works">
-        <div class="container">
-            <h2 class="section-title lang-content es active">¿Cómo Funciona?</h2>
-            <h2 class="section-title lang-content en">How It Works</h2>
-            
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <h4 class="lang-content es active">Crea tu Cuenta</h4>
-                    <h4 class="lang-content en">Create Your Account</h4>
-                    <p class="lang-content es active">
-                        Login con Google o email. Tus datos se guardan de forma segura en la nube.
-                    </p>
-                    <p class="lang-content en">
-                        Login with Google or email. Your data is securely stored in the cloud.
-                    </p>
-                </div>
-                
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <h4 class="lang-content es active">Ingresa tus Datos</h4>
-                    <h4 class="lang-content en">Enter Your Data</h4>
-                    <p class="lang-content es active">
-                        Fecha, hora y lugar de nacimiento exactos. Solo una vez, para siempre.
-                    </p>
-                    <p class="lang-content en">
-                        Exact birth date, time and location. Just once, forever.
-                    </p>
-                </div>
-                
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <h4 class="lang-content es active">Cálculos Automáticos</h4>
-                    <h4 class="lang-content en">Automatic Calculations</h4>
-                    <p class="lang-content es active">
-                        Swiss Ephemeris calcula posiciones planetarias con precisión milimétrica.
-                    </p>
-                    <p class="lang-content en">
-                        Swiss Ephemeris calculates planetary positions with millimeter precision.
-                    </p>
-                </div>
-                
-                <div class="step">
-                    <div class="step-number">4</div>
-                    <h4 class="lang-content es active">IA Personalizada</h4>
-                    <h4 class="lang-content en">Personalized AI</h4>
-                    <p class="lang-content es active">
-                        Google Gemini AI genera horóscopos, energías diarias, sinastrías y tránsitos personalizados.
-                    </p>
-                    <p class="lang-content en">
-                        Google Gemini AI generates personalized horoscopes, daily energies, synastry and transits.
-                    </p>
-                </div>
-            </div>
-            
-            <div style="text-align: center; margin-top: 60px; max-width: 800px; margin-left: auto; margin-right: auto;">
-                <h3 style="color: white; margin-bottom: 20px; font-size: 1.8rem;" class="lang-content es active">✨ Una Vez, Para Siempre</h3>
-                <h3 style="color: white; margin-bottom: 20px; font-size: 1.8rem;" class="lang-content en">✨ Once, Forever</h3>
-                
-                <p style="color: #b0b0d0; font-size: 1.1rem; line-height: 1.8;" class="lang-content es active">
-                    Ingresas tus datos de nacimiento <strong>una sola vez</strong>. La app los guarda de forma segura 
-                    y los usa para generar <strong>todos tus análisis astrológicos</strong>: horóscopos diarios, 
-                    energías, sinastrías, tránsitos planetarios, y más. Todo personalizado solo para ti.
-                </p>
-                <p style="color: #b0b0d0; font-size: 1.1rem; line-height: 1.8;" class="lang-content en">
-                    You enter your birth data <strong>just once</strong>. The app securely stores it 
-                    and uses it to generate <strong>all your astrological analyses</strong>: daily horoscopes, 
-                    energies, synastry, planetary transits, and more. Everything personalized just for you.
-                </p>
-            </div>
-        </div>
-    </section>
+                <!-- Question 2 -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="lang-content es active">¿Dónde y cómo se guardan mis datos?</span>
+                        <span class="lang-content en">Where and how is my data stored?</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p class="lang-content es active">
+                            Tus datos de nacimiento se guardan de forma encriptada y segura en <strong>Firebase Cloud</strong>. Solo tú puedes acceder a ellos y los análisis se generan en tiempo real.
+                        </p>
+                        <p class="lang-content en">
+                            Your birth data is securely stored and encrypted in <strong>Firebase Cloud</strong>. Only you can access it, and analyses are generated in real-time.
+                        </p>
+                    </div>
+                </details>
 
-    <!-- FAQ Section -->
-    <section class="features" id="faq">
-        <div class="container">
-            <h2 class="section-title lang-content es active">Preguntas Frecuentes</h2>
-            <h2 class="section-title lang-content en">Frequently Asked Questions</h2>
-            
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-database"></i>
+                <!-- Question 3 -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="lang-content es active">¿Cómo funciona la Inteligencia Artificial?</span>
+                        <span class="lang-content en">How does the AI work?</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p class="lang-content es active">
+                            <strong>Google Gemini AI</strong> analiza las posiciones astronómicas exactas de tus planetas y casas para generar interpretaciones y horóscopos sintéticos y personalizados. No son respuestas predefinidas.
+                        </p>
+                        <p class="lang-content en">
+                            <strong>Google Gemini AI</strong> analyzes the exact astronomical positions of your planets and houses to generate deep personalized interpretations. These are not static predefined answers.
+                        </p>
                     </div>
-                    <h3 class="lang-content es active">¿Cómo se calculan los datos?</h3>
-                    <h3 class="lang-content en">How are data calculated?</h3>
-                    <p class="lang-content es active">
-                        Usamos <strong>Swiss Ephemeris</strong>, la misma base de datos astronómicos 
-                        que usan los astrólogos profesionales. Cálculos offline con precisión científica.
-                    </p>
-                    <p class="lang-content en">
-                        We use <strong>Swiss Ephemeris</strong>, the same astronomical database 
-                        used by professional astrologers. Offline calculations with scientific precision.
-                    </p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-cloud"></i>
+                </details>
+
+                <!-- Question 4 -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="lang-content es active">¿Se actualizan los tránsitos automáticamente?</span>
+                        <span class="lang-content en">Do transits update automatically?</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p class="lang-content es active">
+                            Sí. Horóscopos diarios, energías y tránsitos planetarios se actualizan automáticamente usando tus datos guardados, sin necesidad de reingresar información.
+                        </p>
+                        <p class="lang-content en">
+                            Yes. Daily horoscopes, energies, and planetary transits update automatically using your saved data. No need to re-enter information.
+                        </p>
                     </div>
-                    <h3 class="lang-content es active">¿Dónde se guardan mis datos?</h3>
-                    <h3 class="lang-content en">Where is my data stored?</h3>
-                    <p class="lang-content es active">
-                        Tus datos de nacimiento se guardan de forma segura en <strong>Firebase Cloud</strong>. 
-                        Solo tú puedes acceder a ellos. Los análisis se generan en tiempo real.
-                    </p>
-                    <p class="lang-content en">
-                        Your birth data is securely stored in <strong>Firebase Cloud</strong>. 
-                        Only you can access it. Analyses are generated in real-time.
-                    </p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-robot"></i>
+                </details>
+
+                <!-- Question 5 -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="lang-content es active">¿Es segura la aplicación AstroChart?</span>
+                        <span class="lang-content en">Is the AstroChart app secure?</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p class="lang-content es active">
+                            Totalmente. Empleamos <strong>Firebase Authentication</strong> y protocolos de encriptación de datos. Tus datos personales nunca se comparten con terceros ni se comercializan.
+                        </p>
+                        <p class="lang-content en">
+                            Completely. We employ <strong>Firebase Authentication</strong> and data encryption protocols. Your personal data is never shared with third parties.
+                        </p>
                     </div>
-                    <h3 class="lang-content es active">¿Cómo funciona la IA?</h3>
-                    <h3 class="lang-content en">How does AI work?</h3>
-                    <p class="lang-content es active">
-                        <strong>Google Gemini AI</strong> analiza tus posiciones planetarias y genera 
-                        interpretaciones personalizadas. No son respuestas predefinidas.
-                    </p>
-                    <p class="lang-content en">
-                        <strong>Google Gemini AI</strong> analyzes your planetary positions and generates 
-                        personalized interpretations. These are not predefined answers.
-                    </p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-sync-alt"></i>
+                </details>
+
+                <!-- Question 6 -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="lang-content es active">¿La aplicación funciona sin conexión a internet?</span>
+                        <span class="lang-content en">Does the application work offline?</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p class="lang-content es active">
+                            Los <strong>cálculos astronómicos</strong> y el mapa de posiciones planetarias funcionan offline. Las interpretaciones de IA y horóscopos diarios requieren conexión para generarse.
+                        </p>
+                        <p class="lang-content en">
+                            <strong>Astronomical calculations</strong> and the planetary map work offline. AI interpretations and daily horoscopes require a connection to generate.
+                        </p>
                     </div>
-                    <h3 class="lang-content es active">¿Se actualiza automáticamente?</h3>
-                    <h3 class="lang-content en">Does it update automatically?</h3>
-                    <p class="lang-content es active">
-                        Sí. Horóscopos diarios, energías y tránsitos se actualizan automáticamente 
-                        usando tus datos guardados. Sin necesidad de reingresar información.
-                    </p>
-                    <p class="lang-content en">
-                        Yes. Daily horoscopes, energies and transits update automatically 
-                        using your saved data. No need to re-enter information.
-                    </p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3 class="lang-content es active">¿Es segura la app?</h3>
-                    <h3 class="lang-content en">Is the app secure?</h3>
-                    <p class="lang-content es active">
-                        Totalmente. Usamos <strong>Firebase Authentication</strong> y encriptación de datos. 
-                        Tus datos personales nunca se comparten con terceros.
-                    </p>
-                    <p class="lang-content en">
-                        Completely. We use <strong>Firebase Authentication</strong> and data encryption. 
-                        Your personal data is never shared with third parties.
-                    </p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <h3 class="lang-content es active">¿Funciona sin internet?</h3>
-                    <h3 class="lang-content en">Does it work offline?</h3>
-                    <p class="lang-content es active">
-                        Los <strong>cálculos astronómicos</strong> funcionan offline. La IA y horóscopos 
-                        diarios requieren conexión para generarse, pero luego son accesibles.
-                    </p>
-                    <p class="lang-content en">
-                        <strong>Astronomical calculations</strong> work offline. AI and daily horoscopes 
-                        require connection to generate, but are then accessible.
-                    </p>
-                </div>
+                </details>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-column">
-                    <h4 class="lang-content es active">AstroChart</h4>
-                    <h4 class="lang-content en">AstroChart</h4>
-                    <p class="lang-content es active" style="color: #b0b0d0; margin-top: 15px;">
-                        Astrología científica con IA para la era moderna.
-                    </p>
-                    <p class="lang-content en" style="color: #b0b0d0; margin-top: 15px;">
-                        Scientific astrology with AI for the modern era.
-                    </p>
+                <div>
+                    <h3 style="font-family: var(--font-title); color: #ffffff; margin-bottom: 0.5rem;">AstroChart</h3>
+                    <p style="font-size: 0.95rem;">Desarrollado por EJS Studios | Swiss Ephemeris + Gemini AI</p>
                 </div>
-                
-                <div class="footer-column">
-                    <h4 class="lang-content es active">Enlaces Rápidos</h4>
-                    <h4 class="lang-content en">Quick Links</h4>
-                    <ul class="footer-links">
-                        <li><a href="#features" class="lang-content es active">Características</a><a href="#features" class="lang-content en">Features</a></li>
-                        <li><a href="#how-it-works" class="lang-content es active">Cómo Funciona</a><a href="#how-it-works" class="lang-content en">How It Works</a></li>
-                        <li><a href="#screenshots" class="lang-content es active">Capturas</a><a href="#screenshots" class="lang-content en">Screenshots</a></li>
-                        <li><a href="#faq" class="lang-content es active">FAQ</a><a href="#faq" class="lang-content en">FAQ</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4 class="lang-content es active">Legal</h4>
-                    <h4 class="lang-content en">Legal</h4>
-                    <ul class="footer-links">
-                        <li><a href="#" class="lang-content es active">Política de Privacidad</a><a href="#" class="lang-content en">Privacy Policy</a></li>
-                        <li><a href="#" class="lang-content es active">Términos de Servicio</a><a href="#" class="lang-content en">Terms of Service</a></li>
-                        <li><a href="#" class="lang-content es active">Licencias</a><a href="#" class="lang-content en">Licenses</a></li>
-                        <li><a href="#" class="lang-content es active">Soporte</a><a href="#" class="lang-content en">Support</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4 class="lang-content es active">Contacto</h4>
-                    <h4 class="lang-content en">Contact</h4>
-                    <ul class="footer-links">
-                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i>info@ejsstudios.com</li>
-                        <li><i class="fas fa-mobile-alt" style="margin-right: 10px;"></i>App ID: com.ejs.birthchart</li>
-                        <li><i class="fab fa-google-play" style="margin-right: 10px;"></i>
-                            <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" target="_blank" style="color: #b0b0d0;">
-                                Google Play Store
-                            </a>
-                        </li>
-                        <li>
-                            <div style="display: flex; gap: 15px; margin-top: 15px;">
-                                <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" 
-                                   target="_blank" 
-                                   style="color: #b0b0d0; font-size: 20px;"
-                                   aria-label="Google Play Store">
-                                    <i class="fab fa-google-play"></i>
-                                </a>
-                                <a href="#" 
-                                   style="color: #b0b0d0; font-size: 20px;"
-                                   aria-label="Twitter"
-                                   onclick="alert('Twitter disponible próximamente'); return false;">
-                                    <i class="fab fa-twitter"></i>
-                                </a>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
+                <ul class="footer-links">
+                    <li>
+                        <a href="https://play.google.com/store/apps/details?id=com.ejs.birthchart" target="_blank" rel="noopener noreferrer" title="Google Play Store">
+                            <i class="fab fa-google-play"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://wa.me/584242920043" target="_blank" rel="noopener noreferrer" title="WhatsApp (+58 424 292 0043)">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://ejsstudios.com" target="_blank" rel="noopener noreferrer" title="EJS Studios">
+                            <i class="fas fa-globe"></i>
+                        </a>
+                    </li>
+                </ul>
             </div>
-            
-            <div class="copyright">
-                <p class="lang-content es active">&copy; 2026 AstroChart. Todos los derechos reservados.</p>
-                <p class="lang-content en">&copy; 2026 AstroChart. All rights reserved.</p>
-                <p style="margin-top: 10px; font-size: 0.8rem; color: #888;">
-                    Swiss Ephemeris data licensed for commercial use in mobile applications.
-                </p>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year-astro"></span> AstroChart by EJS Studios. Todos los derechos reservados. | Contacto: info@ejsstudios.com</p>
             </div>
         </div>
-    </section>
+    </footer>
 
+    <!-- Interactive Scripts -->
     <script>
-        // Language Toggle Functionality
-        document.addEventListener('DOMContentLoaded', function() {
-            const langButtons = document.querySelectorAll('.lang-btn');
-            const langContents = document.querySelectorAll('.lang-content');
-            
-            // Set default language based on browser
-            const browserLang = navigator.language || navigator.userLanguage;
-            const defaultLang = browserLang.startsWith('es') ? 'es' : 'en';
-            
-            // Initialize with default language
-            document.querySelector(`.lang-btn[data-lang="${defaultLang}"]`).click();
-            
-            langButtons.forEach(button => {
-                button.addEventListener('click', function() {
-                    const lang = this.getAttribute('data-lang');
-                    
-                    // Update active button
-                    langButtons.forEach(btn => btn.classList.remove('active'));
-                    this.classList.add('active');
-                    
-                    // Update active content
-                    langContents.forEach(content => {
-                        content.classList.remove('active');
-                        if (content.classList.contains(lang)) {
-                            content.classList.add('active');
-                        }
-                    });
-                    
-                    // Update body class for potential CSS variations
-                    document.body.className = lang;
-                    
-                    // Track language change event
-                    if (typeof gtag !== 'undefined') {
-                        gtag('event', 'language_change', {
-                            'event_category': 'engagement',
-                            'event_label': lang
-                        });
+        document.getElementById('year-astro').textContent = new Date().getFullYear();
+
+        // Language Switcher Logic
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const lang = this.getAttribute('data-lang');
+                
+                document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                document.querySelectorAll('.lang-content').forEach(content => {
+                    content.classList.remove('active');
+                    if (content.classList.contains(lang)) {
+                        content.classList.add('active');
                     }
                 });
-            });
-            
-            // Smooth scrolling for navigation links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    
-                    const targetId = this.getAttribute('href');
-                    if (targetId === '#') return;
-                    
-                    const targetElement = document.querySelector(targetId);
-                    if (targetElement) {
-                        window.scrollTo({
-                            top: targetElement.offsetTop - 80,
-                            behavior: 'smooth'
-                        });
-                        
-                        // Track scroll to section
-                        if (typeof gtag !== 'undefined') {
-                            gtag('event', 'scroll_to_section', {
-                                'event_category': 'engagement',
-                                'event_label': targetId
-                            });
-                        }
-                    }
-                });
-            });
-            
-            // APK Download button functionality
-            document.getElementById('apk-download-btn').addEventListener('click', function() {
-                const isES = document.querySelector('.lang-btn[data-lang="es"]').classList.contains('active');
-                
-                if (isES) {
-                    alert('Descarga directa del APK disponible próximamente. Por ahora, descarga desde Google Play Store.');
-                } else {
-                    alert('Direct APK download available soon. For now, download from Google Play Store.');
-                }
-                
-                // Track APK download attempt
-                if (typeof gtag !== 'undefined') {
-                    gtag('event', 'apk_download_click', {
-                        'event_category': 'conversion',
-                        'event_label': 'apk_download_button'
-                    });
-                }
-            });
-            
-            // Track Play Store button clicks
-            document.querySelectorAll('a[href*="play.google.com"]').forEach(link => {
-                link.addEventListener('click', function() {
-                    if (typeof gtag !== 'undefined') {
-                        gtag('event', 'play_store_click', {
-                            'event_category': 'conversion',
-                            'event_label': 'play_store_download'
-                        });
-                    }
-                });
-            });
-            
-            // Add floating animation delays dynamically
-            const floatingElements = document.querySelectorAll('.floating');
-            floatingElements.forEach((el, index) => {
-                el.style.animationDelay = `${index * 1.5}s`;
-            });
-            
-            // Performance metrics
-            window.addEventListener('load', function() {
-                const perfData = window.performance.timing;
-                const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
-                
-                if (typeof gtag !== 'undefined') {
-                    gtag('event', 'page_load', {
-                        'event_category': 'performance',
-                        'event_label': 'load_time',
-                        'value': pageLoadTime
-                    });
-                }
+
+                document.documentElement.lang = lang;
             });
         });
-        
-        // Basic Google Analytics (replace GA_MEASUREMENT_ID with your actual ID)
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-XXXXXXXXXX'); // REPLACE THIS WITH YOUR GA4 MEASUREMENT ID
-        
-        // Error tracking
-        window.addEventListener('error', function(e) {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'js_error', {
-                    'event_category': 'error',
-                    'event_label': e.message,
-                    'value': e.lineno
-                });
-            }
-        });
+
+        // Interactive Astrology Calculator Algorithm
+        const zodiacDict = {
+            capricornio: { nameEs: 'Capricornio ♑', nameEn: 'Capricorn ♑', elementEs: 'Tierra 🌍', elementEn: 'Earth 🌍', descEs: 'Ambicioso, estructurado y disciplinado. Tu mente práctica convierte metas en realidades sólidas.', descEn: 'Ambitious, structured, and disciplined. Your practical mind turns goals into solid reality.' },
+            acuario: { nameEs: 'Acuario ♒', nameEn: 'Aquarius ♒', elementEs: 'Aire 💨', elementEn: 'Air 💨', descEs: 'Visionario, independiente e innovador. Tu mente adelantada a su época inspira el futuro.', descEn: 'Visionary, independent, and innovative. Your forward-thinking mind inspires the future.' },
+            piscis: { nameEs: 'Piscis ♓', nameEn: 'Pisces ♓', elementEs: 'Agua 🌊', elementEn: 'Water 🌊', descEs: 'Intuitivo, empático y creativo. Conectas profundamente con la dimensión espiritual del cosmos.', descEn: 'Intuitive, empathetic, and creative. You deeply connect with the spiritual dimension of cosmos.' },
+            aries: { nameEs: 'Aries ♈', nameEn: 'Aries ♈', elementEs: 'Fuego 🔥', elementEn: 'Fire 🔥', descEs: 'Pionero, enérgico y valiente. Lideras nuevos caminos con entusiasmo indomable.', descEn: 'Pioneer, energetic, and courageous. You lead new paths with untamed enthusiasm.' },
+            tauro: { nameEs: 'Tauro ♉', nameEn: 'Taurus ♉', elementEs: 'Tierra 🌍', elementEn: 'Earth 🌍', descEs: 'Resiliente, paciente y determinado. Valoras la estabilidad y la belleza auténtica.', descEn: 'Resilient, patient, and determined. You value stability and authentic beauty.' },
+            geminis: { nameEs: 'Géminis ♊', nameEn: 'Gemini ♊', elementEs: 'Aire 💨', elementEn: 'Air 💨', descEs: 'Versátil, curioso y comunicativo. Tu intelecto rápido absorbe y comparte conocimiento.', descEn: 'Versatile, curious, and communicative. Your quick mind absorbs and shares knowledge.' },
+            cancer: { nameEs: 'Cáncer ♋', nameEn: 'Cancer ♋', elementEs: 'Agua 🌊', elementEn: 'Water 🌊', descEs: 'Protector, sensible y profundamente leal. Tu intuición guía tus decisiones vitales.', descEn: 'Protective, sensitive, and loyal. Your strong intuition guides vital life decisions.' },
+            leo: { nameEs: 'Leo ♌', nameEn: 'Leo ♌', elementEs: 'Fuego 🔥', elementEn: 'Fire 🔥', descEs: 'Carismático, generoso y brillante. Iluminas cualquier espacio con tu calidez vital.', descEn: 'Charismatic, generous, and bright. You light up any space with your vital warmth.' },
+            virgo: { nameEs: 'Virgo ♍', nameEn: 'Virgo ♍', elementEs: 'Tierra 🌍', elementEn: 'Earth 🌍', descEs: 'Analítico, perfeccionista y servicial. Tu atención a los detalles garantiza excelencia.', descEn: 'Analytical, detail-oriented, and helpful. Your attention to details ensures excellence.' },
+            libra: { nameEs: 'Libra ♎', nameEn: 'Libra ♎', elementEs: 'Aire 💨', elementEn: 'Air 💨', descEs: 'Armónico, diplomático y estético. Buscas el equilibrio y la belleza en tus relaciones.', descEn: 'Harmonious, diplomatic, and artistic. You seek balance and beauty in all relationships.' },
+            escorpio: { nameEs: 'Escorpio ♏', nameEn: 'Scorpio ♏', elementEs: 'Agua 🌊', elementEn: 'Water 🌊', descEs: 'Intenso, transformador y perspicaz. Tu fuerza emocional supera cualquier desafío.', descEn: 'Intense, transformative, and insightful. Your emotional strength overcomes any challenge.' },
+            sagitario: { nameEs: 'Sagitario ♐', nameEn: 'Sagittarius ♐', elementEs: 'Fuego 🔥', elementEn: 'Fire 🔥', descEs: 'Optimista, explorador y filosófico. Tu búsqueda de la verdad no conoce fronteras.', descEn: 'Optimistic, explorer, and philosophical. Your quest for truth knows no limits.' }
+        };
+
+        function getZodiacKey(day, month) {
+            if ((month === 1 && day >= 20) || (month === 2 && day <= 18)) return 'acuario';
+            if ((month === 2 && day >= 19) || (month === 3 && day <= 20)) return 'piscis';
+            if ((month === 3 && day >= 21) || (month === 4 && day <= 19)) return 'aries';
+            if ((month === 4 && day >= 20) || (month === 5 && day <= 20)) return 'tauro';
+            if ((month === 5 && day >= 21) || (month === 6 && day <= 20)) return 'geminis';
+            if ((month === 6 && day >= 21) || (month === 7 && day <= 22)) return 'cancer';
+            if ((month === 7 && day >= 23) || (month === 8 && day <= 22)) return 'leo';
+            if ((month === 8 && day >= 23) || (month === 9 && day <= 22)) return 'virgo';
+            if ((month === 9 && day >= 23) || (month === 10 && day <= 22)) return 'libra';
+            if ((month === 10 && day >= 23) || (month === 11 && day <= 21)) return 'escorpio';
+            if ((month === 11 && day >= 22) || (month === 12 && day <= 21)) return 'sagitario';
+            return 'capricornio';
+        }
+
+        function calculateAstrology() {
+            const dateInput = document.getElementById('calcBirthDate').value;
+            if (!dateInput) return;
+
+            const parts = dateInput.split('-');
+            if (parts.length < 3) return;
+
+            const month = parseInt(parts[1], 10);
+            const day = parseInt(parts[2], 10);
+
+            const key = getZodiacKey(day, month);
+            const sign = zodiacDict[key];
+            const isEs = document.querySelector('.lang-btn[data-lang="es"]').classList.contains('active');
+
+            const titleText = isEs ? `${sign.nameEs} — Elemento ${sign.elementEs}` : `${sign.nameEn} — Element ${sign.elementEn}`;
+            const descText = isEs ? sign.descEs : sign.descEn;
+
+            document.getElementById('resSignName').textContent = titleText;
+            document.getElementById('resSignDesc').textContent = descText;
+            document.getElementById('calcResult').style.display = 'block';
+        }
+
+        calculateAstrology();
     </script>
-    
-    <!-- Google Analytics Script (uncomment and add your GA4 ID) -->
-    <!--
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    -->
 </body>
 </html>
